@@ -1,0 +1,6 @@
+/* index.css
+   PURPOSE: Pulls in Tailwind's base, component, and utility styles.
+   These three lines are what make Tailwind classes work. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
